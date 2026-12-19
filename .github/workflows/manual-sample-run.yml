@@ -1,0 +1,14 @@
+name: First Flow
+
+on: 
+  workflow_dispatch:
+      
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Hello World!
+        run: echo "Hello Naveen Gaddam, Welcome to GitHub Actions"
+      
+  
