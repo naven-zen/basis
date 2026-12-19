@@ -1,14 +1,14 @@
-name: First Flow
+name: Manual invoke of GH actions
 
 on: 
   workflow_dispatch:
       
 jobs:
-  first-job:
+  Manual-invoke-first-job:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Hello World!
-        run: echo "Hello Naveen Gaddam, Welcome to GitHub Actions"
+      - name: Manual Hello World!
+        run: echo "Hello Naveen Gaddam, Welcome to Manual invocation GitHub Actions"
       
   
